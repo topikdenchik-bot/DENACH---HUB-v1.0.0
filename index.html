@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DENACH HUB</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="logo">DENACH <span>HUB</span></div>
+
+        <div class="menu-title">МЕНЮ</div>
+        <nav>
+            <a href="#" class="nav-link active" data-page="home">⌂ Главная</a>
+            <a href="#" class="nav-link" data-page="games">▣ Каталог игр</a>
+            <a href="#" class="nav-link" data-page="resources">▤ Ресурсы</a>
+            <a href="#" class="nav-link" data-page="about">ⓘ О проекте</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="online-dot"></div>
+            DENACH HUB <span>v1.0</span>
+        </div>
+    </aside>
+
+    <main class="main">
+        <header class="topbar">
+            <div>
+                <div class="small-text">WELCOME TO</div>
+                <h2>DENACH <span>HUB</span></h2>
+            </div>
+            <div class="clock" id="clock">00:00:00</div>
+        </header>
+
+        <section id="home" class="page active-page">
+            <div class="hero">
+                <div class="hero-content">
+                    <div class="tag">YOUR GAMING SPACE</div>
+                    <h1>ТВОЙ МИР.<br><span>ТВОИ ИГРЫ.</span></h1>
+                    <p>Добро пожаловать в DENACH HUB — место для настоящих геймеров.</p>
+                    <button class="primary-btn" onclick="showPage('games')">
+                        Открыть каталог →
+                    </button>
+                </div>
+                <div class="hero-decoration">DH</div>
+            </div>
+
+            <div class="section-heading">
+                <div>
+                    <div class="small-text">DISCOVER</div>
+                    <h2>Популярные игры</h2>
+                </div>
+                <button class="text-btn" onclick="showPage('games')">Все игры →</button>
+            </div>
+
+            <div class="game-grid">
+                <article class="game-card">
+                    <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg" alt="CS2">
+                    <div class="game-info">
+                        <span class="game-category">SHOOTER</span>
+                        <h3>Counter-Strike 2</h3>
+                        <p>Тактический шутер 12+ </p>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1672970/header.jpg" alt="Minecraft">
+                    <div class="game-info">
+                        <span class="game-category">SANDBOX</span>
+                        <h3>Minecraft</h3>
+                        <p>Мир без границ 5+</p>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1172470/header.jpg" alt="Apex Legends">
+                    <div class="game-info">
+                        <span class="game-category">BATTLE ROYALE</span>
+                        <h3>Apex Legends</h3>
+                        <p>Королевская битва 11+</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="welcome-box">
+                <div>
+                    <div class="small-text">DENACH HUB COMMUNITY</div>
+                    <h2>Больше, чем просто игры.</h2>
+                    <p>Исследуй каталог, находи полезные ресурсы и создавай свою игровую коллекцию. Удачи в развитии!!!</p>
+                </div>
+                <div class="community-icon">✦</div>
+            </div>
+        </section>
+
+        <section id="games" class="page">
+            <div class="page-heading">
+                <div class="small-text">GAME LIBRARY</div>
+                <h1>Каталог <span>игр</span></h1>
+                <p>Выбирай игру и открывай для себя новые миры.</p>
+            </div>
+
+            <input id="gameSearch" class="search" type="text"
+                   placeholder="⌕  Поиск игры...">
+
+            <div class="game-grid catalog-grid" id="catalog">
+                <article class="game-card" data-name="counter strike 2 cs2">
+                    <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg" alt="CS2">
+                    <div class="game-info">
+                        <span class="game-category">SHOOTER</span>
+                        <h3>Counter-Strike 2</h3>
+                        <p>Тактический шутер 12+</p>
+                        <a href="https://store.steampowered.com/app/730/" target="_blank">Открыть игру ↗</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-name="minecraft майнкрафт">
+                    <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1672970/header.jpg" alt="Minecraft">
+                    <div class="game-info">
+                        <span class="game-category">SANDBOX</span>
+                        <h3>Minecraft</h3>
+                        <p>Мир без границ 5+</p>
+                        <a href="https://www.minecraft.net/" target="_blank">Открыть сайт ↗</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-name="apex legends">
+                    <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1172470/header.jpg" alt="Apex Legends">
+                    <div class="game-info">
+                        <span class="game-category">BATTLE ROYALE</span>
+                        <h3>Apex Legends</h3>
+                        <p>Королевская битва 11+</p>
+                        <a href="https://store.steampowered.com/app/1172470/" target="_blank">Открыть игру ↗</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-name="war thunder">
+                    <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/236390/header.jpg" alt="War Thunder">
+                    <div class="game-info">
+                        <span class="game-category">SIMULATOR</span>
+                        <h3>War Thunder</h3>
+                        <p>Военная техника 12+</p>
+                        <a href="https://store.steampowered.com/app/236390/" target="_blank">Открыть игру ↗</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-name="geometry dash">
+                    <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/322170/header.jpg" alt="Geometry Dash">
+                    <div class="game-info">
+                        <span class="game-category">ARCADE</span>
+                        <h3>Geometry Dash</h3>
+                        <p>Ритм и реакция 5+</p>
+                        <a href="https://store.steampowered.com/app/322170/" target="_blank">Открыть игру ↗</a>
+                    </div>
+                </article>
+
+                <article class="game-card" data-name="beamng drive">
+                    <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/284160/header.jpg" alt="BeamNG.drive">
+                    <div class="game-info">
+                        <span class="game-category">SIMULATOR</span>
+                        <h3>BeamNG.drive</h3>
+                        <p>Реалистичный автосимулятор 10+</p>
+                        <a href="https://store.steampowered.com/app/284160/" target="_blank">Открыть игру ↗</a>
+                    </div>
+                </article>
+            </div>
+            <p id="noResults" class="empty-message" hidden>Игры не найдены.</p>
+        </section>
+
+        <section id="resources" class="page">
+            <div class="page-heading">
+                <div class="small-text">DOWNLOAD CENTER</div>
+                <h1>Игровые <span>ресурсы</span></h1>
+                <p>Полезные сайты и инструменты для геймеров.</p>
+            </div>
+
+            <div class="resource-grid">
+                <a href="https://www.minecraft.net/" target="_blank" class="resource-card">
+                    <span>▣</span>
+                    <h3>Minecraft</h3>
+                    <p>Официальный сайт игры</p>
+                    <b>Перейти ↗</b>
+                </a>
+                <a href="https://store.steampowered.com/" target="_blank" class="resource-card">
+                    <span>◈</span>
+                    <h3>Steam</h3>
+                    <p>Игровая платформа</p>
+                    <b>Перейти ↗</b>
+                </a>
+                <a href="https://www.nvidia.com/" target="_blank" class="resource-card">
+                    <span>◉</span>
+                    <h3>NVIDIA</h3>
+                    <p>Видеокарты и технологии</p>
+                    <b>Перейти ↗</b>
+                </a>
+            </div>
+        </section>
+
+        <section id="about" class="page">
+            <div class="page-heading">
+                <div class="small-text">ABOUT US</div>
+                <h1>О проекте <span>DENACH</span></h1>
+            </div>
+            <div class="about-box">
+                <div class="big-logo">DENACH HUB</div>
+                <p>DENACH HUB — личный игровой портал, созданный для геймеров.</p>
+                <p>Здесь собраны игры, полезные ресурсы и всё необходимое для игрового мира.</p>
+                <div class="version">VERSION 1.0.0</div>
+            </div>
+        </section>
+
+        <footer>
+            <span>© 2026 DENACH HUB</span>
+            <span>MADE FOR GAMERS <b>✦</b></span>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
